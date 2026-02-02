@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+//create schema for post
 const Post = new mongoose.Schema({
   name: { type: String, required: true },
   prompt: { type: String, required: true },

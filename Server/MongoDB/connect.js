@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+//connect to mongoDB
 const connectDB = (url) => {
   mongoose.set("strictQuery", true);
   mongoose

@@ -1,7 +1,7 @@
 import React from "react";
 import { download } from "../assets";
 import { DownloadImg } from "../Utils";
-
+//genrate card for each image
 const Card = ({ _id, name, prompt, picture }) => {
   return (
     <div className="rounded-xl relative group shadow-card card hover:translate-y-[0.5rem] hover:shadow-cardhover">

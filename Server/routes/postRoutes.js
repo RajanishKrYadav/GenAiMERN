@@ -3,7 +3,7 @@ import * as dotenv from "dotenv";
 import { v2 as cloudinary } from "cloudinary";
 
 import PostSchema from "../MongoDB/Models/model.js";
-
+//configure cloudinary
 dotenv.config();
 const router = express.Router();
 cloudinary.config({
